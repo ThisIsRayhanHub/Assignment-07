@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="assent/css/style.css">
+</head>
+<body>
+   <nav>
+       <ul class="sidebar">
+           <li onclick="hidSidebar()"><a href="#"> <i class="fa-solid fa-x"></i></a></li>
+           <li><a href="#"> Home</a></li>
+           <li><a href="#"> Blog</a></li>
+           <li><a href="#"> Contarct</a></li>
+           <li><a href="#"> From</a></li>
+           <li><a href="#"> Login</a></li>
+       </ul>
+       <ul>
+           <li><a href="#"> Navigation</a></li>
+           <li class="hidMenu"><a href="#"> Home</a></li>
+           <li class="hidMenu"><a href="#"> Blog</a></li>
+           <li class="hidMenu"><a href="#"> Contarct</a></li>
+           <li class="hidMenu"><a href="#"> From</a></li>
+           <li class="hidMenu"><a href="#"> Login</a></li>
+           <li class="menuBtn" onclick="showSidebar()"><a href="#"><i class="fas fa-bars"></i></a></li>
+        
+       </ul>
+   </nav>
+    <!-- hero section code start hare  -->
+            <div class="main-div">
+                 <div class="header-container">
+
+                    <h4> You can leaer with us!</h4>
+                    <h1> Welcome To Progaming course</h1>
+                    <h4> With a lot of language</h4>
+                    <button class="button"> Purchase our courses</button>
+
+                </div>
+            </div>
+                
+  
+                <!-- services section code hare  -->
+                  <div class="ser-mainDiv">
+                    <h2>Ours Servise</h2>
+
+                     <div class="singlePrentdiv">
+                         <div> 
+                            <img src="assent/img/Graphic Icon.png" alt="">
+                         <h2>Graphic Design</h2>
+                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas dolores dolorem porro voluptate recusandae aliquid mollitia voluptates cupiditate atque odio.</p>
+                          <button>Read More</button>
+                    </div>
+                         <div> 
+                            <img src="assent/img/Web Design icon.png" alt="">
+                         <h2>Website Design</h2>
+                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas dolores dolorem porro voluptate recusandae aliquid mollitia voluptates cupiditate atque odio.</p>
+                          <button>Read More</button>
+                    </div>
+                         <div> 
+                            <img src="assent/img/Web Devlopment icon.png" alt="">
+                         <h2>Web Devplopment</h2>
+                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas dolores dolorem porro voluptate recusandae aliquid mollitia voluptates cupiditate atque odio.</p>
+                          <button>Read More</button>
+                    </div>
+
+                     </div>
+                </div>
+ 
+     <script>
+          function showSidebar(){
+            const sideBar= document.querySelector('.sidebar');
+            sideBar.style.display = 'flex'
+          }
+          function hidSidebar(){
+              const sideBar= document.querySelector('.sidebar');
+            sideBar.style.display = 'none'
+          }
+     </script>
+    
+</body>
+</html>

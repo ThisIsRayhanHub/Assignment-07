@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* background-image: url("lap.jpg"); */
+}
+
+body{
+  
+    
+}
+nav{
+    background-color: #fff;
+    box-shadow: 3px 3px  5px rgba(0,0, 0, 0.1);
+
+}
+ul{
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+ul li{
+    height: 50px;
+}
+ul li a{
+    height: 100%;
+    padding: 0px 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: black;
+}
+nav a:hover{
+    background: #f0f0f0;
+}
+nav ul li:first-child{
+    margin-right: auto;
+    font-size: 20px;
+    font-weight: bold;
+}
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999;
+    background: rgba(255, 255, 255, 0.132);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(0,0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+}
+.sidebar li{
+    width: 100%; 
+}
+.sidebar a{
+    width: 100%;
+}
+.menuBtn{
+    display: none;
+}
+@media(max-width: 800px ){
+ .hidMenu{
+    display: none;
+ }
+ .menuBtn{
+    display: block;
+ }
+}
+@media(max-width: 400px ){
+ .sidebar{
+    width: 100%;
+ }
+}
+
+
+.main-div{
+    /* min-height: 100vh; */
+    background-image:  linear-gradient(rgba(26, 27, 26, 0.212), rgba(52, 53, 52, 0.295)), url(/assent/img/laptop.jpg);
+    background-size: cover;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.header-container{
+    width: max-content;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    padding-top: 15%;
+    text-align: center;
+    
+}
+.header-container h4{
+    color: rgb(189, 186, 26);
+    font-size: 25px;
+    
+}
+.header-container h1{
+     background-color: rgba(11, 88, 165, 0.548);
+    width: 455px;
+    margin: 20px auto;
+    font-size: 40px;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+
+}
+.header-container button{
+  font-size: 22px;
+    padding: 15px 20px;
+    margin-top: 20px;
+    background-color: rgba(5, 70, 136, 0.712);
+    color: white;
+    border-radius: 40px 5px 40px 5px;
+    border: 3px solid white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+   .header-container > button:hover{
+    /* background-color: rgba(0, 0, 0, 0.116); */
+    background: none;
+}
+@media(max-width: 550px ){
+     .header-container h1{
+              width: 400px;
+     }
+     .header-container {
+        padding-top: 30%;
+     }
+}
+@media(max-width: 440px ){
+     .header-container h1{
+              width: 300px;
+        font-size: 30px;
+            
+     }
+    
+}
+.ser-mainDiv{
+    margin: 50px 0;
+}
+.ser-mainDiv h2{
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.singlePrentdiv {
+    width: 1000px;
+    margin: auto;
+     display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+.singlePrentdiv div{
+    border-radius: 10px;
+    padding: 20px 0;
+    box-shadow:0px 0px 5px 3px #c7c4c4b0;
+        
+}
+.singlePrentdiv div:hover{
+     box-shadow:3px 0px 5px 0px #c7c4c4b0;
+} 
+.singlePrentdiv  img{
+    width: 8%;
+}
+.singlePrentdiv h2{
+    color: rgb(230, 133, 15);
+    margin: 15px;
+    font-size: 25px;
+}
+.singlePrentdiv button{
+    border: none;
+    padding: 10px 20px;
+    color: white;
+   border-radius: 10px;
+    background: rgb(102, 102, 218);
+    margin-top: 15px;
+    cursor: pointer;
+}
+.singlePrentdiv button:hover{
+    background: orange;
+    transition: 0.4s;
+}
+@media (max-width: 1020px) and (min-width: 800px){
+  
+    .singlePrentdiv {
+         width: 800px;
+        grid-template-columns:repeat(2, 1fr);
+        padding: 0pc 30px;
+    }
+}
+@media (max-width: 790px) and (min-width: 300px){
+    .singlePrentdiv {
+         width: 400px;
+        grid-template-columns:repeat(1, 1fr);
+        padding: 20px 20px;
+        margin-top: 10px;
+    }
+}
